@@ -1,0 +1,19 @@
+name: foodchow_menu
+description: Menu and cart demo app with sample data.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
